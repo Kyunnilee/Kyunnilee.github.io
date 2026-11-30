@@ -92,6 +92,10 @@ html[data-theme="dark"] .post-content {
 .apro-teaser {
   margin: -0.75rem 0 0.25rem;
 }
+/* no caption under the teaser: pull the first section heading up */
+.post-content .apro-teaser + h2 {
+  margin-top: 1.75rem;
+}
 .apro-teaser video {
   display: block;
   width: 100%;
@@ -1115,4 +1119,13 @@ sup.apro-cite:target {
 }
 .apro-refs a {
   color: var(--global-text-color);
+}
+
+/* collapsible reference list */
+details.apro-refs-toggle > summary {
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--apro-accent-text);
+  margin: 0.5rem 0;
 }
