@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Welcome to my project page! Some cool and fun projects I have worked on during my studies.
 nav: true

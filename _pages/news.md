@@ -1,6 +1,6 @@
 ---
 layout: page
-title: news
+title: News
 permalink: /news/
 announcements:
   limit: 10 # Set your desired limit here

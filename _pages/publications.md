@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description: Most updated publications can be found on my Google Scholar profile.
 nav: true
 nav_order: 2
