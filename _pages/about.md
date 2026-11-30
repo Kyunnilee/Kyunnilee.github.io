@@ -18,9 +18,9 @@ announcements:
   limit: 4 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: false
+  enabled: true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 2 # leave blank to include all the blog posts
+  limit: 1 # leave blank to include all the blog posts
 ---
 
 Hi! I am Heekyung(Anne) Lee. I am a Computer Science Ph.D. student at [UC Berkeley](https://www.berkeley.edu/), supervised under Prof. [Trevor Darrell](https://people.eecs.berkeley.edu/~trevor/) at [BAIR](https://bair.berkeley.edu/). Previously, I received my B.S. in Computer Science from [POSTECH](https://www.postech.ac.kr/eng/).
