@@ -89,12 +89,12 @@ html[data-theme="dark"] .post-content {
 .tldr p {
   margin: 0.5rem 0 0;
 }
+/* teaser sits between the author line and the TL;DR box */
 .apro-teaser {
-  margin: -0.75rem 0 0.25rem;
+  margin: 0 0 1.25rem;
 }
-/* no caption under the teaser: pull the first section heading up */
-.post-content .apro-teaser + h2 {
-  margin-top: 1.75rem;
+.post-content .apro-teaser + .tldr {
+  margin-top: 0;
 }
 .apro-teaser video {
   display: block;
