@@ -25,7 +25,7 @@ latest_posts:
 
 Hi! I am Heekyung(Anne) Lee. I am a Computer Science Ph.D. student at [UC Berkeley](https://www.berkeley.edu/), supervised under Prof. [Trevor Darrell](https://people.eecs.berkeley.edu/~trevor/) at [BAIR](https://bair.berkeley.edu/). Previously, I received my B.S. in Computer Science from [POSTECH](https://www.postech.ac.kr/eng/).
 
-<p>I'm interested in building trustworthy multimodal agents that can reason and interact in the real world.</p>
+<p>I'm recently interested in active perception of multimodal agents to unlock hidden properties when interacting with humans and in real-world.</p>
 
 Feel free to check out my [publications](https://kyunnilee.github.io/publications/) and [projects](/projects/).
 
